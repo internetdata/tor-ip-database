@@ -70,7 +70,7 @@ Any MaxMind DB reader can open the file through its generic lookup, and so can o
 | `confidence` | Confidence of the correctness of this observation. |
 | `last_seen` | Last time this observation was made. |
 
-Guard, middle and exit nodes are all in the file, listed the same way. Only exit nodes connect to websites for Tor users, which means a match on your site is nearly always one.
+Guard, middle and exit nodes are all in the file, listed the same way. Only exit nodes connect to websites for Tor users, which means a match on your site is nearly always one. A node that leaves Tor is gone from the file within a week.
 
 Tor's bridges aren't in it. They're private entry points that never connect to your site.
 
