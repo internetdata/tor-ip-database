@@ -8,10 +8,10 @@ The IP addresses of Tor exit nodes and relays, updated daily. The list covers IP
 
 | File | What's in it | Size |
 | --- | --- | --- |
-| [`tor-ipv4.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-ipv4.txt) | 11,188 IPv4 ranges, one CIDR per line | 186 KB |
-| [`tor-ipv6.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-ipv6.txt) | 2,783 IPv6 ranges, one CIDR per line | 82.1 KB |
-| [`tor_ip_v1.csv.gz`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor_ip_v1.csv.gz) | The full database as a gzipped CSV, 13,777 rows | 112 KB |
-| [`tor_ip_v1.mmdb`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor_ip_v1.mmdb) | The same rows as an MMDB, to look up an IP address | 945 KB |
+| [`tor-ipv4.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-ipv4.txt) | 6,257 IPv4 ranges, one CIDR per line | 105 KB |
+| [`tor-ipv6.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-ipv6.txt) | 2,785 IPv6 ranges, one CIDR per line | 82.2 KB |
+| [`tor_ip_v1.csv.gz`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor_ip_v1.csv.gz) | The full database as a gzipped CSV, 8,952 rows | 77.7 KB |
+| [`tor_ip_v1.mmdb`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor_ip_v1.mmdb) | The same rows as an MMDB, to look up an IP address | 840 KB |
 
 These links always give you the latest files. The [releases page](https://github.com/internetdata/tor-ip-database/releases) keeps each day's, with their checksums.
 
