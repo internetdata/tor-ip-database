@@ -1,6 +1,6 @@
 # [<img src="https://s3.internetdata.io/internetdata-public/brand/mark.svg" alt="InternetData" height="28"/>](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=tor-ip-database) Tor IP Database
 
-Every Tor exit node and relay by IP address, updated daily. It covers IPv4 and IPv6, and you can download all of it here for free, with no account.
+The IP addresses of Tor exit nodes and relays, updated daily. The list covers IPv4 and IPv6, and you can download all of it here for free, with no account.
 
 ## Download
 
