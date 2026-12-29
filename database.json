@@ -1,3 +1,59 @@
 {
-    "license": "CC BY-SA 4.0"
+    "license": "CC BY-SA 4.0",
+    "id": "tor_ip_v1",
+    "name": "Tor IP",
+    "updated": "2026-12-29",
+    "entries": 13777,
+    "lists": {
+        "tor-ipv4.txt": 11188,
+        "tor-ipv6.txt": 2783
+    },
+    "files": {
+        "tor-ipv4.txt": {
+            "bytes": 190810,
+            "sha256": "86a9f33a62a7b148caf895788d92c71cf6f167f1afdf1b12495a8e1b4b8447c7"
+        },
+        "tor-ipv6.txt": {
+            "bytes": 84098,
+            "sha256": "c95305e57863e5ac5e721250b1c730991e492ae251a7d2b9d644e8977fa059e4"
+        },
+        "tor_ip_v1.csv.gz": {
+            "bytes": 114990,
+            "sha256": "95b30985a1d7bb2bfbdfda1717496b7c8d8388e1231f9b7b861565db5d950840"
+        },
+        "tor_ip_v1.mmdb": {
+            "bytes": 967566,
+            "sha256": "2ef6219dc499310aeda6a191b9c773b4d43f4646fd458df93ce969b79e4a1e9c"
+        }
+    },
+    "columns": {
+        "csvgz": [
+            {
+                "name": "start_ip",
+                "type": "ipaddress"
+            },
+            {
+                "name": "end_ip",
+                "type": "ipaddress"
+            },
+            {
+                "name": "confidence",
+                "type": "string"
+            },
+            {
+                "name": "last_seen",
+                "type": "date"
+            }
+        ],
+        "mmdb": [
+            {
+                "name": "confidence",
+                "type": "string"
+            },
+            {
+                "name": "last_seen",
+                "type": "date"
+            }
+        ]
+    }
 }
