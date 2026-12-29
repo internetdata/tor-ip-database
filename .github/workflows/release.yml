@@ -26,7 +26,8 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           # An old run started again has nothing to add: a later push has taken the branch.
-          if [ "$(git ls-remote origin refs/heads/files | cut --fields=1)" != "$GITHUB_SHA" ] ; then
+          newest="$(git ls-remote --exit-code origin refs/heads/files)"
+          if [ "${newest%%[[:space:]]*}" != "$GITHUB_SHA" ] ; then
             echo "a later push has replaced these files"
             exit 0
           fi
