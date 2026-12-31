@@ -2,28 +2,28 @@
     "license": "CC BY-SA 4.0",
     "id": "tor_ip_v1",
     "name": "Tor IP",
-    "updated": "2026-12-30",
-    "entries": 8937,
+    "updated": "2026-12-31",
+    "entries": 8973,
     "lists": {
-        "tor-ipv4.txt": 6234,
-        "tor-ipv6.txt": 2793
+        "tor-ipv4.txt": 6257,
+        "tor-ipv6.txt": 2803
     },
     "files": {
         "tor-ipv4.txt": {
-            "bytes": 106785,
-            "sha256": "8ee0f79f1516a92609ca3b44d4cfbe3b7b3fddad6b8bd81449f211029a84ec06"
+            "bytes": 107209,
+            "sha256": "480bf62db1597d370f8da486cc35c2f24de224c68494ae50396d6f4766815b21"
         },
         "tor-ipv6.txt": {
-            "bytes": 84495,
-            "sha256": "7c28d2ad36225f96a6f6d57217b4f7ccfd262f7ca01e27c40f36736ee2d7847c"
+            "bytes": 84855,
+            "sha256": "4f2c31f3a3ce3bf6c5480a1b4a208c1f3500acbf327781182a6a005e9e7f45ff"
         },
         "tor_ip_v1.csv.gz": {
-            "bytes": 79906,
-            "sha256": "7059f387ac434e1dcd4a7d3652d95a511a0c8da0345cac673cd51975525a20cd"
+            "bytes": 80210,
+            "sha256": "fdc57f0e4a9cc6affa6c25700170ac3b939ba7691e1ec69d7c41483e541467cb"
         },
         "tor_ip_v1.mmdb": {
-            "bytes": 866796,
-            "sha256": "ed45339a12045ceb4a4afa6a0c4635f826f2e748a7ef5f97d0f53d88d27d6e24"
+            "bytes": 872769,
+            "sha256": "c5b94e16daa40987c3b9e004621c369f24acb8a71de0a19ef5145be0e4a4feba"
         }
     },
     "columns": {
