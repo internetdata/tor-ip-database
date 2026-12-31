@@ -6,7 +6,9 @@
     "entries": 8973,
     "lists": {
         "tor-ipv4.txt": 6257,
-        "tor-ipv6.txt": 2803
+        "tor-ipv6.txt": 2803,
+        "tor-exit-ipv4.txt": 705,
+        "tor-exit-ipv6.txt": 479
     },
     "files": {
         "tor-ipv4.txt": {
@@ -17,13 +19,21 @@
             "bytes": 84855,
             "sha256": "4f2c31f3a3ce3bf6c5480a1b4a208c1f3500acbf327781182a6a005e9e7f45ff"
         },
+        "tor-exit-ipv4.txt": {
+            "bytes": 12142,
+            "sha256": "0e31f5c631e2659f1b3e76232b84cc0b8c4e5421efd4f75cca91e696144580c4"
+        },
+        "tor-exit-ipv6.txt": {
+            "bytes": 13567,
+            "sha256": "af627f76c12cab5b84fade7074fe69cbda83838d9af2a70bc483429b42e3ffd4"
+        },
         "tor_ip_v1.csv.gz": {
             "bytes": 80210,
             "sha256": "fdc57f0e4a9cc6affa6c25700170ac3b939ba7691e1ec69d7c41483e541467cb"
         },
         "tor_ip_v1.mmdb": {
             "bytes": 872769,
-            "sha256": "c5b94e16daa40987c3b9e004621c369f24acb8a71de0a19ef5145be0e4a4feba"
+            "sha256": "691b2051c431a7a5694bfab599ab1e560f5dc73dabae34dc9dfe5156c237d3f3"
         }
     },
     "columns": {

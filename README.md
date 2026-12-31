@@ -10,6 +10,8 @@ The IP addresses of Tor exit nodes and relays, updated daily. The list covers IP
 | --- | --- | --- |
 | [`tor-ipv4.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-ipv4.txt) | 6,257 IPv4 ranges, one CIDR per line | 105 KB |
 | [`tor-ipv6.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-ipv6.txt) | 2,803 IPv6 ranges, one CIDR per line | 82.9 KB |
+| [`tor-exit-ipv4.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-exit-ipv4.txt) | 705 IPv4 ranges of exit nodes alone, one CIDR per line | 11.9 KB |
+| [`tor-exit-ipv6.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-exit-ipv6.txt) | 479 IPv6 ranges of exit nodes alone, one CIDR per line | 13.2 KB |
 | [`tor_ip_v1.csv.gz`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor_ip_v1.csv.gz) | The full database as a gzipped CSV, 8,973 rows | 78.3 KB |
 | [`tor_ip_v1.mmdb`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor_ip_v1.mmdb) | The same rows as an MMDB, to look up an IP address | 852 KB |
 
@@ -37,13 +39,21 @@ mv tor-ipv4.new tor-ipv4.txt && {
 } | sudo ipset -exist restore
 ```
 
-pfSense, OPNsense, FortiGate and most other firewalls can load a list from a URL. Give them this one, which downloads without a redirect:
+pfSense, OPNsense, FortiGate and most other firewalls can load a list from a URL. These two download without a redirect. Load both if people can reach your site over IPv6, since Tor Browser tries IPv6 first:
 
 ```
 https://raw.githubusercontent.com/internetdata/tor-ip-database/main/tor-ipv4.txt
+https://raw.githubusercontent.com/internetdata/tor-ip-database/main/tor-ipv6.txt
 ```
 
-Our [setup guides](https://docs.internetdata.io/integrations/firewalls?utm_source=github&utm_medium=referral&utm_campaign=tor-ip-database) show where each firewall takes it. They're written for the copy on our API, which needs a key. This one doesn't.
+If you only want to block the exit nodes, use these instead:
+
+```
+https://raw.githubusercontent.com/internetdata/tor-ip-database/main/tor-exit-ipv4.txt
+https://raw.githubusercontent.com/internetdata/tor-ip-database/main/tor-exit-ipv6.txt
+```
+
+Our [setup guides](https://docs.internetdata.io/integrations/firewalls?utm_source=github&utm_medium=referral&utm_campaign=tor-ip-database) show where each firewall takes it. They're written for the copies on our API, which need a key. These don't.
 
 ## Look up an IP address
 
@@ -71,6 +81,8 @@ Any MaxMind DB reader can open the file through its generic lookup, and so can o
 | `last_seen` | Last time this observation was made. |
 
 Guard, middle and exit nodes are all in the file, listed the same way. Only exit nodes connect to websites for Tor users, which means a match on your site is nearly always one. A node that leaves Tor is gone from the file within a week.
+
+`tor-exit-ipv4.txt` and `tor-exit-ipv6.txt` have only the exit nodes that worked in the last 24 hours, so they're the shorter lists to load if all you want is to know who comes to your site through Tor.
 
 Tor's bridges aren't in it. They're private entry points that never connect to your site.
 
