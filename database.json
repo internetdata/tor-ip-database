@@ -2,38 +2,38 @@
     "license": "CC BY-SA 4.0",
     "id": "tor_ip_v1",
     "name": "Tor IP",
-    "updated": "2026-12-31",
-    "entries": 8973,
+    "updated": "2027-01-01",
+    "entries": 8985,
     "lists": {
-        "tor-ipv4.txt": 6257,
-        "tor-ipv6.txt": 2803,
-        "tor-exit-ipv4.txt": 705,
-        "tor-exit-ipv6.txt": 479
+        "tor-ipv4.txt": 6262,
+        "tor-ipv6.txt": 2810,
+        "tor-exit-ipv4.txt": 718,
+        "tor-exit-ipv6.txt": 474
     },
     "files": {
         "tor-ipv4.txt": {
-            "bytes": 107209,
-            "sha256": "480bf62db1597d370f8da486cc35c2f24de224c68494ae50396d6f4766815b21"
+            "bytes": 107291,
+            "sha256": "172a46961f48fb4dd7e42cc4829357ba7de549cc474181f22bff52b0e9916ac7"
         },
         "tor-ipv6.txt": {
-            "bytes": 84855,
-            "sha256": "4f2c31f3a3ce3bf6c5480a1b4a208c1f3500acbf327781182a6a005e9e7f45ff"
+            "bytes": 85133,
+            "sha256": "6ab61cb750813c58c41b90afd84ac48965af3087362133ce8704e7b09e511ff2"
         },
         "tor-exit-ipv4.txt": {
-            "bytes": 12142,
-            "sha256": "0e31f5c631e2659f1b3e76232b84cc0b8c4e5421efd4f75cca91e696144580c4"
+            "bytes": 12370,
+            "sha256": "f25d669d2b065b6dd6d7951222cbb9825fa9b8914211f1d1a47c75079fa516d7"
         },
         "tor-exit-ipv6.txt": {
-            "bytes": 13567,
-            "sha256": "af627f76c12cab5b84fade7074fe69cbda83838d9af2a70bc483429b42e3ffd4"
+            "bytes": 13432,
+            "sha256": "ade807747d1c88579ebca8740149777d2e25fc23c38e4f1c1522ce756655fb45"
         },
         "tor_ip_v1.csv.gz": {
-            "bytes": 80210,
-            "sha256": "fdc57f0e4a9cc6affa6c25700170ac3b939ba7691e1ec69d7c41483e541467cb"
+            "bytes": 80359,
+            "sha256": "8b9407efb963f390e563a339fe49d1245a22fab3619d8ec6a7c58b0f6354058d"
         },
         "tor_ip_v1.mmdb": {
-            "bytes": 872769,
-            "sha256": "691b2051c431a7a5694bfab599ab1e560f5dc73dabae34dc9dfe5156c237d3f3"
+            "bytes": 872784,
+            "sha256": "7ef7ec98e53d9284f80e92b14a6bfe6acbe0872107f5710246a1a684aa4571bb"
         }
     },
     "columns": {
