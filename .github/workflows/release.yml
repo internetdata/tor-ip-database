@@ -1,0 +1,53 @@
+name: Release
+
+# Puts each day's full files on a release, so they download with no account from links that never change:
+# releases/latest/download/<file>. The files branch holds the latest day alone, and each push of it is one day.
+on:
+  push:
+    branches: [files]
+
+permissions:
+  contents: write
+
+# Two days pushed close together are released in turn.
+concurrency:
+  group: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check the files against their sums
+        run: sha256sum --check --strict SHA256SUMS
+      - name: Release them under their date
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          # An old run started again has nothing to add: a later push has taken the branch.
+          newest="$(git ls-remote --exit-code origin refs/heads/files)"
+          if [ "${newest%%[[:space:]]*}" != "$GITHUB_SHA" ] ; then
+            echo "a later push has replaced these files"
+            exit 0
+          fi
+          # A day's second build gets a number after the date. The same files are never released twice, only made
+          # the latest again, as after a bad build is taken back. A draft is a run cut off before it published.
+          day="$(cat DATE)"
+          tag="$day"
+          n=1
+          while draft="$(gh release view "$tag" --json isDraft --jq .isDraft 2> /dev/null)" ; do
+            if [ "$draft" = true ] ; then
+              gh release delete "$tag" --yes
+              break
+            fi
+            if gh release download "$tag" --pattern SHA256SUMS --output - | cmp --silent - SHA256SUMS ; then
+              gh release edit "$tag" --latest
+              exit 0
+            fi
+            n=$((n + 1))
+            tag="${day}.${n}"
+          done
+          mapfile -t files < <(cut --delimiter=' ' --fields=3- SHA256SUMS)
+          gh release create "$tag" --target main --title "$tag" --notes-file NOTES.md --latest \
+            SHA256SUMS "${files[@]}"
