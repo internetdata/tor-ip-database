@@ -4,16 +4,16 @@ The IP addresses of Tor exit nodes and relays, updated daily. The list covers IP
 
 ## Download
 
-**Updated January 1, 2027**
+**Updated January 2, 2027**
 
 | File | What's in it | Size |
 | --- | --- | --- |
-| [`tor-ipv4.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-ipv4.txt) | 6,262 IPv4 ranges, one CIDR per line | 105 KB |
-| [`tor-ipv6.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-ipv6.txt) | 2,810 IPv6 ranges, one CIDR per line | 83.1 KB |
-| [`tor-exit-ipv4.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-exit-ipv4.txt) | 718 IPv4 ranges of exit nodes alone, one CIDR per line | 12.1 KB |
-| [`tor-exit-ipv6.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-exit-ipv6.txt) | 474 IPv6 ranges of exit nodes alone, one CIDR per line | 13.1 KB |
-| [`tor_ip_v1.csv.gz`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor_ip_v1.csv.gz) | The full database as a gzipped CSV, 8,985 rows | 78.5 KB |
-| [`tor_ip_v1.mmdb`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor_ip_v1.mmdb) | The same rows as an MMDB, to look up an IP address | 852 KB |
+| [`tor-ipv4.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-ipv4.txt) | 6,370 IPv4 ranges, one CIDR per line | 107 KB |
+| [`tor-ipv6.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-ipv6.txt) | 2,852 IPv6 ranges, one CIDR per line | 84.4 KB |
+| [`tor-exit-ipv4.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-exit-ipv4.txt) | 731 IPv4 ranges of exit nodes alone, one CIDR per line | 12.3 KB |
+| [`tor-exit-ipv6.txt`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor-exit-ipv6.txt) | 481 IPv6 ranges of exit nodes alone, one CIDR per line | 13.3 KB |
+| [`tor_ip_v1.csv.gz`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor_ip_v1.csv.gz) | The full database as a gzipped CSV, 9,112 rows | 79.5 KB |
+| [`tor_ip_v1.mmdb`](https://github.com/internetdata/tor-ip-database/releases/latest/download/tor_ip_v1.mmdb) | The same rows as an MMDB, to look up an IP address | 860 KB |
 
 These links always give you the latest files. The [releases page](https://github.com/internetdata/tor-ip-database/releases) keeps each day's, with their checksums.
 
@@ -67,7 +67,7 @@ with maxminddb.open_database("tor_ip_v1.mmdb") as db:
     print(db.get("185.220.101.20"))
 ```
 
-This prints `{'confidence': 'high', 'last_seen': '2027-01-01'}`. An IP address that isn't in the database gives `None`.
+This prints `{'confidence': 'high', 'last_seen': '2027-01-02'}`. An IP address that isn't in the database gives `None`.
 
 Any MaxMind DB reader can open the file through its generic lookup, and so can our free [`mmdb`](https://github.com/internetdata/mmdb) command line tool: `mmdb read 185.220.101.20 tor_ip_v1.mmdb`.
 
